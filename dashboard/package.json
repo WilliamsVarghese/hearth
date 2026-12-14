@@ -1,0 +1,13 @@
+{
+  "name":"hearth-dashboard",
+  "private":true,
+  "scripts":{"build":"esbuild app.jsx style.css --bundle --minify --loader:.woff2=dataurl --outdir=dist --legal-comments=inline"},
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "esbuild": "^0.25.12",
+    "lucide-react": "^0.544.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.180.0"
+  }
+}

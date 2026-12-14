@@ -1,0 +1,17 @@
+{
+  "default": "Home watch",
+  "battery": 86,
+  "low_threshold": 20,
+  "charge_target": 90,
+  "drain_per_second": 0.075,
+  "charge_per_second": 5,
+  "scenarios": {
+    "Home watch": {"resident":"Kitchen","events":[[1,"patrol"]]},
+    "Basic drive": {"resident":"Kitchen","events":[[0,"assist"]]},
+    "Fall during reminder": {"resident":"Kitchen","events":[[0,"medicine"],[3,"fall"],[20,"ack"]]},
+    "Blocked pathway": {"resident":"Kitchen","events":[[0,"block"],[1,"assist"]]},
+    "Offline emergency": {"resident":"Bedroom","events":[[0,"offline"],[1,"medicine"],[2,"fall"],[12,"online"],[22,"ack"]]},
+    "Return to charge": {"resident":"Bathroom","events":[[0,"assist"],[5,"low"]]},
+    "Priority drill": {"resident":"Kitchen","events":[[0,"medicine"],[1,"block"],[2,"offline"],[3,"low"],[4,"assist"],[5,"fall"],[14,"online"],[48,"ack"]]}
+  }
+}

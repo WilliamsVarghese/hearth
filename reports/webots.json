@@ -1,0 +1,700 @@
+{
+  "Home watch": {
+    "t": 44.29,
+    "travel": 20.19,
+    "completed": 1,
+    "plans": 6,
+    "status": "On standby",
+    "pose": [
+      -4.200747740643941,
+      -1.9995216435200323,
+      -3.1367741364194193
+    ],
+    "history": [
+      {
+        "id": 5,
+        "at": 44.29,
+        "text": "Patrol complete",
+        "kind": "check"
+      },
+      {
+        "id": 4,
+        "at": 1.02,
+        "text": "Home patrol started",
+        "kind": "patrol"
+      },
+      {
+        "id": 3,
+        "at": 1.02,
+        "text": "Home patrol queued",
+        "kind": "patrol"
+      },
+      {
+        "id": 2,
+        "at": 0.0,
+        "text": "Resident in kitchen",
+        "kind": "person"
+      },
+      {
+        "id": 1,
+        "at": 0.0,
+        "text": "System ready",
+        "kind": "system"
+      }
+    ],
+    "seconds": 2.75,
+    "min_range": 0.191,
+    "vision": [
+      "Out of view",
+      "Uncertain",
+      "Upright"
+    ],
+    "steps_with_images": 1384
+  },
+  "Basic drive": {
+    "t": 14.75,
+    "travel": 6.27,
+    "completed": 1,
+    "plans": 1,
+    "status": "On standby",
+    "pose": [
+      1.9602705083418246,
+      -2.000000447595329,
+      4.1068406979134075e-07
+    ],
+    "history": [
+      {
+        "id": 6,
+        "at": 14.75,
+        "text": "Assistance delivered",
+        "kind": "check"
+      },
+      {
+        "id": 5,
+        "at": 11.74,
+        "text": "Reached resident",
+        "kind": "assist"
+      },
+      {
+        "id": 4,
+        "at": 0.03,
+        "text": "Assistance request started",
+        "kind": "assist"
+      },
+      {
+        "id": 3,
+        "at": 0.03,
+        "text": "Assistance request queued",
+        "kind": "assist"
+      },
+      {
+        "id": 2,
+        "at": 0.0,
+        "text": "Resident in kitchen",
+        "kind": "person"
+      },
+      {
+        "id": 1,
+        "at": 0.0,
+        "text": "System ready",
+        "kind": "system"
+      }
+    ],
+    "seconds": 0.849,
+    "min_range": 0.565,
+    "vision": [
+      "Horizontal",
+      "Out of view",
+      "Uncertain",
+      "Upright"
+    ],
+    "steps_with_images": 461
+  },
+  "Fall during reminder": {
+    "t": 23.04,
+    "travel": 6.26,
+    "completed": 2,
+    "plans": 2,
+    "status": "On standby",
+    "pose": [
+      1.9640536183492343,
+      -2.0000000000075198,
+      6.924414862433253e-12
+    ],
+    "history": [
+      {
+        "id": 13,
+        "at": 23.04,
+        "text": "Reminder delivered",
+        "kind": "check"
+      },
+      {
+        "id": 12,
+        "at": 20.03,
+        "text": "Reached resident",
+        "kind": "medicine"
+      },
+      {
+        "id": 11,
+        "at": 20.03,
+        "text": "Medicine reminder started",
+        "kind": "medicine"
+      },
+      {
+        "id": 10,
+        "at": 20.0,
+        "text": "Fall drill complete",
+        "kind": "check"
+      },
+      {
+        "id": 9,
+        "at": 20.0,
+        "text": "Alert acknowledged",
+        "kind": "check"
+      },
+      {
+        "id": 8,
+        "at": 11.65,
+        "text": "Reached resident",
+        "kind": "fall"
+      },
+      {
+        "id": 7,
+        "at": 3.01,
+        "text": "Fall response started",
+        "kind": "fall"
+      },
+      {
+        "id": 6,
+        "at": 3.01,
+        "text": "Medicine reminder paused",
+        "kind": "medicine"
+      },
+      {
+        "id": 5,
+        "at": 3.01,
+        "text": "Fall alert in kitchen",
+        "kind": "fall"
+      },
+      {
+        "id": 4,
+        "at": 0.03,
+        "text": "Medicine reminder started",
+        "kind": "medicine"
+      },
+      {
+        "id": 3,
+        "at": 0.03,
+        "text": "Medicine reminder queued",
+        "kind": "medicine"
+      },
+      {
+        "id": 2,
+        "at": 0.0,
+        "text": "Resident in kitchen",
+        "kind": "person"
+      },
+      {
+        "id": 1,
+        "at": 0.0,
+        "text": "System ready",
+        "kind": "system"
+      }
+    ],
+    "seconds": 1.312,
+    "min_range": 0.565,
+    "vision": [
+      "Horizontal",
+      "Out of view"
+    ],
+    "steps_with_images": 720
+  },
+  "Blocked pathway": {
+    "t": 27.9,
+    "travel": 10.95,
+    "completed": 1,
+    "plans": 1,
+    "status": "On standby",
+    "pose": [
+      2.055854698264978,
+      -1.934161182521194,
+      -0.06618443580734884
+    ],
+    "history": [
+      {
+        "id": 8,
+        "at": 27.9,
+        "text": "Assistance delivered",
+        "kind": "check"
+      },
+      {
+        "id": 7,
+        "at": 24.9,
+        "text": "Reached resident",
+        "kind": "assist"
+      },
+      {
+        "id": 6,
+        "at": 1.02,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 5,
+        "at": 1.02,
+        "text": "Assistance request started",
+        "kind": "assist"
+      },
+      {
+        "id": 4,
+        "at": 1.02,
+        "text": "Assistance request queued",
+        "kind": "assist"
+      },
+      {
+        "id": 3,
+        "at": 0.03,
+        "text": "Kitchen doorway blocked",
+        "kind": "block"
+      },
+      {
+        "id": 2,
+        "at": 0.0,
+        "text": "Resident in kitchen",
+        "kind": "person"
+      },
+      {
+        "id": 1,
+        "at": 0.0,
+        "text": "System ready",
+        "kind": "system"
+      }
+    ],
+    "seconds": 1.533,
+    "min_range": 0.194,
+    "vision": [
+      "Horizontal",
+      "Out of view",
+      "Uncertain",
+      "Upright"
+    ],
+    "steps_with_images": 872
+  },
+  "Offline emergency": {
+    "t": 25.06,
+    "travel": 5.27,
+    "completed": 2,
+    "plans": 2,
+    "status": "On standby",
+    "pose": [
+      -1.3700113496180488,
+      1.9379695355667264,
+      3.0783798594801044
+    ],
+    "history": [
+      {
+        "id": 15,
+        "at": 25.06,
+        "text": "Reminder delivered",
+        "kind": "check"
+      },
+      {
+        "id": 14,
+        "at": 22.05,
+        "text": "Reached resident",
+        "kind": "medicine"
+      },
+      {
+        "id": 13,
+        "at": 22.05,
+        "text": "Medicine reminder started",
+        "kind": "medicine"
+      },
+      {
+        "id": 12,
+        "at": 22.02,
+        "text": "Fall drill complete",
+        "kind": "check"
+      },
+      {
+        "id": 11,
+        "at": 22.02,
+        "text": "Alert acknowledged",
+        "kind": "check"
+      },
+      {
+        "id": 10,
+        "at": 13.47,
+        "text": "Reached resident",
+        "kind": "fall"
+      },
+      {
+        "id": 9,
+        "at": 12.0,
+        "text": "Internet restored",
+        "kind": "wifi"
+      },
+      {
+        "id": 8,
+        "at": 2.02,
+        "text": "Fall response started",
+        "kind": "fall"
+      },
+      {
+        "id": 7,
+        "at": 2.02,
+        "text": "Medicine reminder paused",
+        "kind": "medicine"
+      },
+      {
+        "id": 6,
+        "at": 2.02,
+        "text": "Fall alert in bedroom",
+        "kind": "fall"
+      },
+      {
+        "id": 5,
+        "at": 1.02,
+        "text": "Medicine reminder started",
+        "kind": "medicine"
+      },
+      {
+        "id": 4,
+        "at": 1.02,
+        "text": "Medicine reminder queued",
+        "kind": "medicine"
+      },
+      {
+        "id": 3,
+        "at": 0.03,
+        "text": "Internet lost \u00b7 local control",
+        "kind": "wifi"
+      },
+      {
+        "id": 2,
+        "at": 0.0,
+        "text": "Resident in bedroom",
+        "kind": "person"
+      },
+      {
+        "id": 1,
+        "at": 0.0,
+        "text": "System ready",
+        "kind": "system"
+      }
+    ],
+    "seconds": 1.371,
+    "min_range": 0.312,
+    "vision": [
+      "Horizontal",
+      "Out of view",
+      "Uncertain",
+      "Upright"
+    ],
+    "steps_with_images": 783
+  },
+  "Return to charge": {
+    "t": 45.89,
+    "travel": 11.73,
+    "completed": 2,
+    "plans": 3,
+    "status": "On standby",
+    "pose": [
+      1.517149512575732,
+      1.986914838881537,
+      0.012084481084911225
+    ],
+    "history": [
+      {
+        "id": 12,
+        "at": 45.89,
+        "text": "Assistance delivered",
+        "kind": "check"
+      },
+      {
+        "id": 11,
+        "at": 42.88,
+        "text": "Reached resident",
+        "kind": "assist"
+      },
+      {
+        "id": 10,
+        "at": 25.25,
+        "text": "Assistance request started",
+        "kind": "assist"
+      },
+      {
+        "id": 9,
+        "at": 25.22,
+        "text": "Battery recharged",
+        "kind": "check"
+      },
+      {
+        "id": 8,
+        "at": 10.56,
+        "text": "At charging dock",
+        "kind": "charge"
+      },
+      {
+        "id": 7,
+        "at": 5.02,
+        "text": "Return to dock started",
+        "kind": "charge"
+      },
+      {
+        "id": 6,
+        "at": 5.02,
+        "text": "Assistance request paused",
+        "kind": "assist"
+      },
+      {
+        "id": 5,
+        "at": 5.02,
+        "text": "Low battery detected",
+        "kind": "charge"
+      },
+      {
+        "id": 4,
+        "at": 0.03,
+        "text": "Assistance request started",
+        "kind": "assist"
+      },
+      {
+        "id": 3,
+        "at": 0.03,
+        "text": "Assistance request queued",
+        "kind": "assist"
+      },
+      {
+        "id": 2,
+        "at": 0.0,
+        "text": "Resident in bathroom",
+        "kind": "person"
+      },
+      {
+        "id": 1,
+        "at": 0.0,
+        "text": "System ready",
+        "kind": "system"
+      }
+    ],
+    "seconds": 3.012,
+    "min_range": 0.22,
+    "vision": [
+      "Horizontal",
+      "Out of view",
+      "Uncertain",
+      "Upright"
+    ],
+    "steps_with_images": 1434
+  },
+  "Priority drill": {
+    "t": 120.06,
+    "travel": 33.18,
+    "completed": 4,
+    "plans": 6,
+    "status": "On standby",
+    "pose": [
+      2.0558577886610854,
+      -1.9342677930558427,
+      -0.06602341799717858
+    ],
+    "history": [
+      {
+        "id": 31,
+        "at": 120.06,
+        "text": "Reminder delivered",
+        "kind": "check"
+      },
+      {
+        "id": 30,
+        "at": 117.06,
+        "text": "Reached resident",
+        "kind": "medicine"
+      },
+      {
+        "id": 29,
+        "at": 117.06,
+        "text": "Medicine reminder started",
+        "kind": "medicine"
+      },
+      {
+        "id": 28,
+        "at": 117.02,
+        "text": "Assistance delivered",
+        "kind": "check"
+      },
+      {
+        "id": 27,
+        "at": 114.02,
+        "text": "Reached resident",
+        "kind": "assist"
+      },
+      {
+        "id": 26,
+        "at": 88.7,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 25,
+        "at": 88.7,
+        "text": "Assistance request started",
+        "kind": "assist"
+      },
+      {
+        "id": 24,
+        "at": 88.67,
+        "text": "Battery recharged",
+        "kind": "check"
+      },
+      {
+        "id": 23,
+        "at": 73.02,
+        "text": "At charging dock",
+        "kind": "charge"
+      },
+      {
+        "id": 22,
+        "at": 48.06,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 21,
+        "at": 48.06,
+        "text": "Return to dock started",
+        "kind": "charge"
+      },
+      {
+        "id": 20,
+        "at": 48.03,
+        "text": "Fall drill complete",
+        "kind": "check"
+      },
+      {
+        "id": 19,
+        "at": 48.03,
+        "text": "Alert acknowledged",
+        "kind": "check"
+      },
+      {
+        "id": 18,
+        "at": 28.38,
+        "text": "Reached resident",
+        "kind": "fall"
+      },
+      {
+        "id": 17,
+        "at": 14.02,
+        "text": "Internet restored",
+        "kind": "wifi"
+      },
+      {
+        "id": 16,
+        "at": 5.02,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 15,
+        "at": 5.02,
+        "text": "Fall response started",
+        "kind": "fall"
+      },
+      {
+        "id": 14,
+        "at": 5.02,
+        "text": "Return to dock paused",
+        "kind": "charge"
+      },
+      {
+        "id": 13,
+        "at": 5.02,
+        "text": "Fall alert in kitchen",
+        "kind": "fall"
+      },
+      {
+        "id": 12,
+        "at": 4.0,
+        "text": "Assistance request queued",
+        "kind": "assist"
+      },
+      {
+        "id": 11,
+        "at": 3.01,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 10,
+        "at": 3.01,
+        "text": "Return to dock started",
+        "kind": "charge"
+      },
+      {
+        "id": 9,
+        "at": 3.01,
+        "text": "Medicine reminder paused",
+        "kind": "medicine"
+      },
+      {
+        "id": 8,
+        "at": 3.01,
+        "text": "Low battery detected",
+        "kind": "charge"
+      },
+      {
+        "id": 7,
+        "at": 2.02,
+        "text": "Internet lost \u00b7 local control",
+        "kind": "wifi"
+      },
+      {
+        "id": 6,
+        "at": 1.02,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 5,
+        "at": 1.02,
+        "text": "Kitchen doorway blocked",
+        "kind": "block"
+      },
+      {
+        "id": 4,
+        "at": 0.03,
+        "text": "Medicine reminder started",
+        "kind": "medicine"
+      },
+      {
+        "id": 3,
+        "at": 0.03,
+        "text": "Medicine reminder queued",
+        "kind": "medicine"
+      },
+      {
+        "id": 2,
+        "at": 0.0,
+        "text": "Resident in kitchen",
+        "kind": "person"
+      },
+      {
+        "id": 1,
+        "at": 0.0,
+        "text": "System ready",
+        "kind": "system"
+      }
+    ],
+    "seconds": 6.936,
+    "min_range": 0.177,
+    "vision": [
+      "Horizontal",
+      "Out of view",
+      "Uncertain",
+      "Upright"
+    ],
+    "steps_with_images": 3752
+  }
+}
