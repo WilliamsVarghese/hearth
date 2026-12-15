@@ -1,4 +1,4 @@
-import unittest,sys,os,json,time,threading,socket
+import math,unittest,sys,os,json,time,threading,socket
 from pathlib import Path
 from urllib.request import Request,urlopen
 from unittest.mock import patch
@@ -15,22 +15,30 @@ class RobotTests(unittest.TestCase):
         self.assertEqual(build(),(ROOT/'worlds/Home.wbt').read_text())
 
     def test_routes_to_all_rooms(self):
-        for place,(x,y) in PLACES.items():
-            goal=(x+1 if place=="Bedroom" else x-1,y)
-            for barrier in ([],[BLOCK]):
-                obs=OBSTACLES+barrier+[(x,y,.42,1.82)]
-                route=plan(DOCK,goal,obs)
-                self.assertTrue(route,(goal,barrier))
-                self.assertEqual(route[-1],goal)
-                for u,v in zip([DOCK]+route,route):
-                    self.assertTrue(clear(u,v,obs,.26))
+        from resident import Resident
+        for place in PLACES:
+            for blocked in (False,True):
+                with self.subTest(place=place,blocked=blocked):
+                    b=Brain('Basic drive')
+                    b.human=Resident(place,CONFIG['human'])
+                    b.person=b.human.center
+                    b.blocked=blocked
+                    b.event('fall')
+                    b.step(.032)
+                    self.assertTrue(b.path)
+                    self.assertEqual(b.path[-1],b.target())
+                    self.assertLessEqual(math.dist(b.goal,b.person),1.83)
+                    for u,v in zip([DOCK]+b.path,b.path):
+                        self.assertTrue(clear(u,v,b.obstacles(),.26))
 
     def test_preemption_and_resume(self):
         b=Brain('Fall during reminder')
         for i in range(100): b.preview()
         self.assertEqual(b.active,'fall')
         self.assertIn('medicine',b.jobs)
-        for i in range(700): b.preview()
+        for _ in range(1200):
+            b.preview()
+            if b.completed==2: break
         self.assertEqual(b.completed,2)
         logs=[e['text'] for e in reversed(b.history)]
         self.assertLess(logs.index('Fall drill complete'),logs.index('Reminder delivered'))
@@ -39,7 +47,10 @@ class RobotTests(unittest.TestCase):
         b=Brain('Basic drive')
         b.event('low')
         b.event('fall')
-        for i in range(550): b.preview()
+        for _ in range(1100):
+            b.preview()
+            if b.status=='Awaiting acknowledgement': break
+        for _ in range(105): b.preview()
         self.assertTrue(b.fallen)
         self.assertEqual(b.status,'Awaiting acknowledgement')
         b.event('ack')
@@ -47,12 +58,22 @@ class RobotTests(unittest.TestCase):
         self.assertEqual(b.active,'charge')
         self.assertIn('assist',b.jobs)
 
+    def test_alternate_approach_after_exhausted_search(self):
+        # An isolated pocket can present several plausible yet unreachable goals.
+        obs=[(0,0,.12,12)]
+        reachable=set()
+        self.assertEqual(plan((-1,0),(1,0),obs,reachable),[])
+        self.assertIn((-10,0),reachable)
+        self.assertNotIn((10,0),reachable)
+        for target in [(1,1),(-1,1)]:
+            self.assertEqual(plan((-1,0),target,obs,reachable),plan((-1,0),target,obs))
+
     def test_range_override(self):
         self.assertEqual(steer((0,0,0),(1,0),[2,2,2,.04,2,2,2])[0],0)
         b=Brain('Basic drive')
-        self.assertEqual(b.step(.032,(*DOCK,0),[2,2,2,.5,2,2,2]),(0,0))
+        self.assertEqual(b.step(.032,(-4.1,-2.4,0),[2,2,2,.5,2,2,2]),(0,0))
         self.assertTrue(b.detected)
-        b.step(.032,(*DOCK,0),[2]*7)
+        b.step(.032,(-4.1,-2.4,0),[2]*7)
         self.assertGreater(len(b.path),1)
 
     def test_offline_local_alarm(self):
@@ -63,7 +84,7 @@ class RobotTests(unittest.TestCase):
 
     def test_blocking_occupied_door_refused(self):
         b=Brain()
-        b.pose=(0,-2,0)
+        b.pose=(*BLOCK[:2],0)
         b.event('block')
         self.assertFalse(b.blocked)
 
@@ -73,7 +94,9 @@ class RobotTests(unittest.TestCase):
                 b=Brain(name)
                 for i in range(5000):
                     b.preview()
-                    if not b.jobs and not b.events: break
+                    self.assertGreater(math.dist(b.pose[:2],b.person),.85)
+                    self.assertTrue(clear(b.pose[:2],b.pose[:2],b.fixed(),.25))
+                    if not b.jobs and not b.events and (not b.human.auto or b.t>=145): break
                 self.assertEqual(b.completed,expected)
                 self.assertFalse(b.jobs or b.fallen or b.offline)
                 self.assertGreater(b.battery,0)

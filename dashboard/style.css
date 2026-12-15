@@ -105,7 +105,44 @@ footer{text-align:center;margin:18px auto;color:#72837f;font-size:12px}
 @media(max-width:590px){nav,main{width:94%}nav{height:59px;gap:8px}nav strong{font-size:21px}.mqtt{font-size:11px}.clock,.mapfoot small{display:none}select{width:136px;font-size:12px}.controls{gap:5px}.primary{padding:0 9px}.actions>div{grid-template-columns:repeat(3,1fr);gap:8px}.mapfoot{justify-content:center;font-size:11px;padding:0 4px 14px}.maplabel{font-size:9px;padding:2px 4px}.tools{bottom:8px;right:4px}.tools button{height:26px;width:26px}.maphead{padding:12px 12px 0}.maphead h2{font-size:15px}.tabs button{padding:5px 8px}.map{border-radius:14px}.stage{height:72vw}.controls .square,.speed{width:34px}.grid,.left,aside{gap:12px}.history,.alerts,.robot{padding:16px}.entry{font-size:13px}}
 @media(max-width:900px){.grid:has(.alarm) aside{display:contents}.alarm{grid-row:1}.robot{grid-row:3}}
 @media(max-width:590px){.controls{width:100%}.controls label{flex:1;min-width:125px}select{width:100%}.alarm button{margin-left:0}.alerts{padding:12px}.actions button{padding:8px 0}}
-.patrol{background:#dbf8e9;color:#145a4a;border:0;padding:8px 10px;font-size:12px;white-space:nowrap}
+button.patrol{background:#dbf8e9;color:#145a4a;border:0;padding:8px 10px;font-size:12px;white-space:nowrap}
 @media(max-width:900px){.source{display:flex;font-size:11px}.source svg{display:none}}
 @media(max-width:450px){.robot .row{gap:7px}.robot h2{font-size:17px}.patrol{padding:8px}.source{max-width:55px;text-align:center}.avatar{width:38px;height:38px}}
 @media(max-width:355px){.avatar,.source{display:none}}
+.maphead{gap:10px;flex-wrap:wrap}
+.maphead h2{white-space:nowrap}
+.tabs{flex-wrap:wrap}
+.tabs button{padding:6px 10px}
+.resident{padding:17px 20px}
+.resident .row{gap:10px}
+.resident h2{font-size:16px}
+.resident small{color:var(--muted);display:block;margin-top:2px;font-size:13px}
+.resident small:first-letter{text-transform:uppercase}
+.badge{border-radius:50%;color:#ac573d;background:#faebe3;display:grid;place-items:center;width:40px;height:40px}
+.automatic{margin-left:auto;font-size:12px;padding:7px;background:#f4f7f6;border-radius:20px}
+.automatic span{width:24px;border-radius:14px;background:#a2afac;padding:3px}
+.automatic span:after{content:'';display:block;background:white;width:10px;height:10px;border-radius:50%}
+.automatic.on{color:#087469;background:#e7f5ed}
+.automatic.on span{background:#118069}
+.automatic.on span:after{margin-left:auto}
+.walk,.motions,.rescue{display:flex;gap:7px;margin-top:9px}
+.walk{margin-top:15px}
+.walk select{width:50%;flex:auto;appearance:auto;height:36px;padding:0 10px}
+.walk button{padding:0 17px;color:#076e63}
+.motions button,.rescue button{font-size:13px;flex:1;padding:8px 3px}
+.motions button{flex-direction:column;gap:5px}
+.motions svg{color:#49736f}
+.rescue button:first-child{background:#fff4f0;color:#b54534;border:1px solid #f4d6cb}
+.rescue button:last-child{flex:1.5;color:#135686;background:#f1f8ff;border-color:#d1e5f6}
+.reset{padding:0 12px}
+.entries{height:186px}
+.stage{height:clamp(420px,56vh,617px)}
+@media(max-width:1100px){.tabs button{font-size:12px;padding:6px 8px}.maphead{padding:13px 12px 0}.maphead h2{font-size:16px}.grid{grid-template-columns:minmax(0,2fr) 338px}.resident{padding:15px}}
+@media(max-width:900px){
+ .grid{grid-template-columns:1fr}.left,aside,.grid:has(.alarm) aside{display:contents}
+ .map{order:1}.resident{order:2}.robot,.grid:has(.alarm) .robot{order:3;grid-row:auto}
+ .actions{order:4}.history{order:6}.alerts{order:5}.alarm{order:0}
+ .stage{height:65vw;min-height:280px;max-height:570px}.maphead{justify-content:center}
+ .controls{flex-wrap:wrap}.entries{height:245px}
+}
+@media(max-width:590px){nav strong{font-size:17px}.logo{width:32px;height:32px}.source{font-size:10px}.mqtt{padding:6px;font-size:10px;margin-left:1px}.tabs{justify-content:center}.tabs button{font-size:11px;padding:6px 7px}.maphead{gap:7px}.maplabel{font-size:9px}.stage{height:77vw}.maphead h2{font-size:14px}.reset{padding:0 7px;font-size:12px}.actions button{font-size:12px}.controls select{font-size:12px}}

@@ -1,12 +1,19 @@
 {
   "default": "Home watch",
   "battery": 86,
+  "human": {
+    "initial_delay": 3,
+    "speed": 0.69,
+    "walk_order": ["Kitchen","Dining","Living room","Bedroom","Bathroom","Bedroom 2"],
+    "routine": [["walk:Dining",4],["sit",8],["stand",2],["walk:Bathroom",5],
+                ["sleep",10],["wake",3],["walk:Bedroom 2",4],["walk:Kitchen",7]]
+  },
   "low_threshold": 20,
   "charge_target": 90,
   "drain_per_second": 0.075,
   "charge_per_second": 5,
   "scenarios": {
-    "Home watch": {"resident":"Kitchen","events":[[1,"patrol"]]},
+    "Home watch": {"automatic":true,"resident":"Kitchen","events":[[1,"patrol"]]},
     "Basic drive": {"resident":"Kitchen","events":[[0,"assist"]]},
     "Fall during reminder": {"resident":"Kitchen","events":[[0,"medicine"],[3,"fall"],[20,"ack"]]},
     "Blocked pathway": {"resident":"Kitchen","events":[[0,"block"],[1,"assist"]]},

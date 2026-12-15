@@ -1,21 +1,141 @@
 {
   "Home watch": {
-    "t": 44.29,
-    "travel": 20.19,
+    "t": 145.02,
+    "travel": 30.71,
     "completed": 1,
-    "plans": 6,
+    "plans": 8,
     "status": "On standby",
     "pose": [
-      -4.200747740643941,
-      -1.9995216435200323,
-      -3.1367741364194193
+      -5.473571026809666,
+      -1.9684327449364403,
+      3.044330204247661
     ],
     "history": [
       {
-        "id": 5,
-        "at": 44.29,
+        "id": 25,
+        "at": 143.94,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 24,
+        "at": 137.12,
+        "text": "Resident \u00b7 walking",
+        "kind": "person"
+      },
+      {
+        "id": 23,
+        "at": 130.14,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 22,
+        "at": 118.94,
+        "text": "Resident \u00b7 walking",
+        "kind": "person"
+      },
+      {
+        "id": 21,
+        "at": 114.98,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 20,
+        "at": 100.45,
+        "text": "Resident \u00b7 walking",
+        "kind": "person"
+      },
+      {
+        "id": 19,
+        "at": 97.47,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 18,
+        "at": 93.76,
+        "text": "Resident \u00b7 waking",
+        "kind": "person"
+      },
+      {
+        "id": 17,
+        "at": 83.78,
+        "text": "Resident \u00b7 sleeping",
+        "kind": "person"
+      },
+      {
+        "id": 16,
+        "at": 80.06,
+        "text": "Resident \u00b7 lying down",
+        "kind": "person"
+      },
+      {
+        "id": 15,
+        "at": 70.14,
         "text": "Patrol complete",
         "kind": "check"
+      },
+      {
+        "id": 14,
+        "at": 59.39,
+        "text": "Resident \u00b7 walking",
+        "kind": "person"
+      },
+      {
+        "id": 13,
+        "at": 54.4,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 12,
+        "at": 35.52,
+        "text": "Resident \u00b7 walking",
+        "kind": "person"
+      },
+      {
+        "id": 11,
+        "at": 33.54,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 10,
+        "at": 32.13,
+        "text": "Resident \u00b7 standing up",
+        "kind": "person"
+      },
+      {
+        "id": 9,
+        "at": 24.16,
+        "text": "Resident \u00b7 sitting",
+        "kind": "person"
+      },
+      {
+        "id": 8,
+        "at": 22.75,
+        "text": "Resident \u00b7 sitting down",
+        "kind": "person"
+      },
+      {
+        "id": 7,
+        "at": 13.15,
+        "text": "Resident \u00b7 walking",
+        "kind": "person"
+      },
+      {
+        "id": 6,
+        "at": 9.18,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 5,
+        "at": 3.01,
+        "text": "Resident \u00b7 walking",
+        "kind": "person"
       },
       {
         "id": 4,
@@ -42,44 +162,61 @@
         "kind": "system"
       }
     ],
-    "seconds": 2.75,
-    "min_range": 0.191,
+    "seconds": 14.847,
+    "min_range": 0.165,
     "vision": [
       "Out of view",
-      "Uncertain",
       "Upright"
     ],
-    "steps_with_images": 1384
+    "steps_with_images": 4532,
+    "activities": [
+      "IDLE",
+      "LYING_DOWN",
+      "SITTING",
+      "SITTING_DOWN",
+      "SLEEPING",
+      "STANDING_UP",
+      "WAKING",
+      "WALKING"
+    ],
+    "min_person": 1.317,
+    "min_static": 0.378
   },
   "Basic drive": {
-    "t": 14.75,
-    "travel": 6.27,
+    "t": 19.49,
+    "travel": 8.89,
     "completed": 1,
     "plans": 1,
     "status": "On standby",
     "pose": [
-      1.9602705083418246,
-      -2.000000447595329,
-      4.1068406979134075e-07
+      3.3122235659133112,
+      -2.474790800006538,
+      -0.004313438578510959
     ],
     "history": [
       {
-        "id": 6,
-        "at": 14.75,
+        "id": 7,
+        "at": 19.49,
         "text": "Assistance delivered",
         "kind": "check"
       },
       {
-        "id": 5,
-        "at": 11.74,
+        "id": 6,
+        "at": 16.48,
         "text": "Reached resident",
+        "kind": "assist"
+      },
+      {
+        "id": 5,
+        "at": 0.03,
+        "text": "Assistance request started",
         "kind": "assist"
       },
       {
         "id": 4,
         "at": 0.03,
-        "text": "Assistance request started",
-        "kind": "assist"
+        "text": "Resident \u00b7 requesting help",
+        "kind": "person"
       },
       {
         "id": 3,
@@ -100,75 +237,104 @@
         "kind": "system"
       }
     ],
-    "seconds": 0.849,
-    "min_range": 0.565,
+    "seconds": 1.679,
+    "min_range": 0.417,
     "vision": [
-      "Horizontal",
       "Out of view",
       "Uncertain",
       "Upright"
     ],
-    "steps_with_images": 461
+    "steps_with_images": 609,
+    "activities": [
+      "IDLE",
+      "REQUESTING_HELP"
+    ],
+    "min_person": 1.208,
+    "min_static": 0.52
   },
   "Fall during reminder": {
-    "t": 23.04,
-    "travel": 6.26,
+    "t": 25.66,
+    "travel": 8.89,
     "completed": 2,
-    "plans": 2,
+    "plans": 3,
     "status": "On standby",
     "pose": [
-      1.9640536183492343,
-      -2.0000000000075198,
-      6.924414862433253e-12
+      3.3147470860142008,
+      -2.4748188703502785,
+      -0.0042987639066823305
     ],
     "history": [
       {
-        "id": 13,
-        "at": 23.04,
+        "id": 17,
+        "at": 25.66,
         "text": "Reminder delivered",
         "kind": "check"
       },
       {
-        "id": 12,
-        "at": 20.03,
+        "id": 16,
+        "at": 22.66,
         "text": "Reached resident",
         "kind": "medicine"
       },
       {
-        "id": 11,
+        "id": 15,
+        "at": 22.62,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 14,
         "at": 20.03,
         "text": "Medicine reminder started",
         "kind": "medicine"
       },
       {
-        "id": 10,
+        "id": 13,
+        "at": 20.03,
+        "text": "Resident \u00b7 recovering",
+        "kind": "person"
+      },
+      {
+        "id": 12,
         "at": 20.0,
         "text": "Fall drill complete",
         "kind": "check"
       },
       {
-        "id": 9,
+        "id": 11,
         "at": 20.0,
         "text": "Alert acknowledged",
         "kind": "check"
       },
       {
-        "id": 8,
-        "at": 11.65,
+        "id": 10,
+        "at": 16.45,
         "text": "Reached resident",
         "kind": "fall"
       },
       {
-        "id": 7,
+        "id": 9,
+        "at": 4.03,
+        "text": "Resident \u00b7 fallen",
+        "kind": "person"
+      },
+      {
+        "id": 8,
         "at": 3.01,
         "text": "Fall response started",
         "kind": "fall"
       },
       {
-        "id": 6,
+        "id": 7,
         "at": 3.01,
         "text": "Medicine reminder paused",
         "kind": "medicine"
+      },
+      {
+        "id": 6,
+        "at": 3.01,
+        "text": "Resident \u00b7 falling",
+        "kind": "person"
       },
       {
         "id": 5,
@@ -201,49 +367,64 @@
         "kind": "system"
       }
     ],
-    "seconds": 1.312,
-    "min_range": 0.565,
+    "seconds": 2.798,
+    "min_range": 0.418,
     "vision": [
       "Horizontal",
-      "Out of view"
+      "Out of view",
+      "Uncertain"
     ],
-    "steps_with_images": 720
+    "steps_with_images": 802,
+    "activities": [
+      "FALLEN",
+      "FALLING",
+      "IDLE",
+      "RECOVERING"
+    ],
+    "min_person": 1.205,
+    "min_static": 0.52
   },
   "Blocked pathway": {
-    "t": 27.9,
-    "travel": 10.95,
+    "t": 30.21,
+    "travel": 12.14,
     "completed": 1,
     "plans": 1,
     "status": "On standby",
     "pose": [
-      2.055854698264978,
-      -1.934161182521194,
-      -0.06618443580734884
+      3.430891559281474,
+      -2.4218914024417453,
+      -0.05347183646789109
     ],
     "history": [
       {
-        "id": 8,
-        "at": 27.9,
+        "id": 9,
+        "at": 30.21,
         "text": "Assistance delivered",
         "kind": "check"
       },
       {
-        "id": 7,
-        "at": 24.9,
+        "id": 8,
+        "at": 27.2,
         "text": "Reached resident",
         "kind": "assist"
       },
       {
-        "id": 6,
+        "id": 7,
         "at": 1.02,
         "text": "Route recalculated",
         "kind": "block"
       },
       {
-        "id": 5,
+        "id": 6,
         "at": 1.02,
         "text": "Assistance request started",
         "kind": "assist"
+      },
+      {
+        "id": 5,
+        "at": 1.02,
+        "text": "Resident \u00b7 requesting help",
+        "kind": "person"
       },
       {
         "id": 4,
@@ -270,81 +451,111 @@
         "kind": "system"
       }
     ],
-    "seconds": 1.533,
-    "min_range": 0.194,
+    "seconds": 3.14,
+    "min_range": 0.138,
     "vision": [
       "Horizontal",
       "Out of view",
       "Uncertain",
       "Upright"
     ],
-    "steps_with_images": 872
+    "steps_with_images": 944,
+    "activities": [
+      "IDLE",
+      "REQUESTING_HELP"
+    ],
+    "min_person": 0.957,
+    "min_static": 0.352
   },
   "Offline emergency": {
-    "t": 25.06,
-    "travel": 5.27,
+    "t": 28.54,
+    "travel": 4.33,
     "completed": 2,
-    "plans": 2,
+    "plans": 3,
     "status": "On standby",
     "pose": [
-      -1.3700113496180488,
-      1.9379695355667264,
-      3.0783798594801044
+      -3.378461676695405,
+      1.2849811665393065,
+      1.5637737834107084
     ],
     "history": [
       {
-        "id": 15,
-        "at": 25.06,
+        "id": 19,
+        "at": 28.54,
         "text": "Reminder delivered",
         "kind": "check"
       },
       {
-        "id": 14,
-        "at": 22.05,
+        "id": 18,
+        "at": 25.54,
         "text": "Reached resident",
         "kind": "medicine"
       },
       {
-        "id": 13,
+        "id": 17,
+        "at": 24.64,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 16,
         "at": 22.05,
         "text": "Medicine reminder started",
         "kind": "medicine"
       },
       {
-        "id": 12,
+        "id": 15,
+        "at": 22.05,
+        "text": "Resident \u00b7 recovering",
+        "kind": "person"
+      },
+      {
+        "id": 14,
         "at": 22.02,
         "text": "Fall drill complete",
         "kind": "check"
       },
       {
-        "id": 11,
+        "id": 13,
         "at": 22.02,
         "text": "Alert acknowledged",
         "kind": "check"
       },
       {
-        "id": 10,
-        "at": 13.47,
-        "text": "Reached resident",
-        "kind": "fall"
-      },
-      {
-        "id": 9,
+        "id": 12,
         "at": 12.0,
         "text": "Internet restored",
         "kind": "wifi"
       },
       {
-        "id": 8,
+        "id": 11,
+        "at": 9.44,
+        "text": "Reached resident",
+        "kind": "fall"
+      },
+      {
+        "id": 10,
+        "at": 3.04,
+        "text": "Resident \u00b7 fallen",
+        "kind": "person"
+      },
+      {
+        "id": 9,
         "at": 2.02,
         "text": "Fall response started",
         "kind": "fall"
       },
       {
-        "id": 7,
+        "id": 8,
         "at": 2.02,
         "text": "Medicine reminder paused",
         "kind": "medicine"
+      },
+      {
+        "id": 7,
+        "at": 2.02,
+        "text": "Resident \u00b7 falling",
+        "kind": "person"
       },
       {
         "id": 6,
@@ -383,81 +594,95 @@
         "kind": "system"
       }
     ],
-    "seconds": 1.371,
-    "min_range": 0.312,
+    "seconds": 2.42,
+    "min_range": 0.315,
     "vision": [
       "Horizontal",
       "Out of view",
       "Uncertain",
       "Upright"
     ],
-    "steps_with_images": 783
+    "steps_with_images": 892,
+    "activities": [
+      "FALLEN",
+      "FALLING",
+      "IDLE",
+      "RECOVERING"
+    ],
+    "min_person": 1.205,
+    "min_static": 0.514
   },
   "Return to charge": {
-    "t": 45.89,
-    "travel": 11.73,
+    "t": 58.14,
+    "travel": 17.61,
     "completed": 2,
     "plans": 3,
     "status": "On standby",
     "pose": [
-      1.517149512575732,
-      1.986914838881537,
-      0.012084481084911225
+      3.433307702954091,
+      2.034876131577049,
+      0.46112620211478805
     ],
     "history": [
       {
-        "id": 12,
-        "at": 45.89,
+        "id": 13,
+        "at": 58.14,
         "text": "Assistance delivered",
         "kind": "check"
       },
       {
-        "id": 11,
-        "at": 42.88,
+        "id": 12,
+        "at": 55.14,
         "text": "Reached resident",
         "kind": "assist"
       },
       {
-        "id": 10,
-        "at": 25.25,
+        "id": 11,
+        "at": 26.88,
         "text": "Assistance request started",
         "kind": "assist"
       },
       {
-        "id": 9,
-        "at": 25.22,
+        "id": 10,
+        "at": 26.85,
         "text": "Battery recharged",
         "kind": "check"
       },
       {
-        "id": 8,
-        "at": 10.56,
+        "id": 9,
+        "at": 12.16,
         "text": "At charging dock",
         "kind": "charge"
       },
       {
-        "id": 7,
+        "id": 8,
         "at": 5.02,
         "text": "Return to dock started",
         "kind": "charge"
       },
       {
-        "id": 6,
+        "id": 7,
         "at": 5.02,
         "text": "Assistance request paused",
         "kind": "assist"
       },
       {
-        "id": 5,
+        "id": 6,
         "at": 5.02,
         "text": "Low battery detected",
         "kind": "charge"
       },
       {
-        "id": 4,
+        "id": 5,
         "at": 0.03,
         "text": "Assistance request started",
         "kind": "assist"
+      },
+      {
+        "id": 4,
+        "at": 0.03,
+        "text": "Resident \u00b7 requesting help",
+        "kind": "person"
       },
       {
         "id": 3,
@@ -478,141 +703,195 @@
         "kind": "system"
       }
     ],
-    "seconds": 3.012,
-    "min_range": 0.22,
+    "seconds": 5.568,
+    "min_range": 0.129,
     "vision": [
       "Horizontal",
       "Out of view",
       "Uncertain",
       "Upright"
     ],
-    "steps_with_images": 1434
+    "steps_with_images": 1817,
+    "activities": [
+      "IDLE",
+      "REQUESTING_HELP"
+    ],
+    "min_person": 0.929,
+    "min_static": 0.344
   },
   "Priority drill": {
-    "t": 120.06,
-    "travel": 33.18,
+    "t": 120.35,
+    "travel": 33.36,
     "completed": 4,
-    "plans": 6,
+    "plans": 7,
     "status": "On standby",
     "pose": [
-      2.0558577886610854,
-      -1.9342677930558427,
-      -0.06602341799717858
+      3.4308914969728486,
+      -2.4218915413801385,
+      -0.053303619357358833
     ],
     "history": [
       {
-        "id": 31,
-        "at": 120.06,
+        "id": 39,
+        "at": 120.35,
         "text": "Reminder delivered",
         "kind": "check"
       },
       {
-        "id": 30,
-        "at": 117.06,
+        "id": 38,
+        "at": 117.34,
         "text": "Reached resident",
         "kind": "medicine"
       },
       {
-        "id": 29,
-        "at": 117.06,
+        "id": 37,
+        "at": 117.31,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 36,
+        "at": 117.31,
         "text": "Medicine reminder started",
         "kind": "medicine"
       },
       {
-        "id": 28,
-        "at": 117.02,
+        "id": 35,
+        "at": 117.31,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
+        "id": 34,
+        "at": 117.28,
         "text": "Assistance delivered",
         "kind": "check"
       },
       {
-        "id": 27,
-        "at": 114.02,
+        "id": 33,
+        "at": 114.27,
         "text": "Reached resident",
         "kind": "assist"
       },
       {
+        "id": 32,
+        "at": 86.37,
+        "text": "Resident \u00b7 requesting help",
+        "kind": "person"
+      },
+      {
+        "id": 31,
+        "at": 86.34,
+        "text": "Route recalculated",
+        "kind": "block"
+      },
+      {
+        "id": 30,
+        "at": 86.34,
+        "text": "Assistance request started",
+        "kind": "assist"
+      },
+      {
+        "id": 29,
+        "at": 86.3,
+        "text": "Battery recharged",
+        "kind": "check"
+      },
+      {
+        "id": 28,
+        "at": 70.72,
+        "text": "At charging dock",
+        "kind": "charge"
+      },
+      {
+        "id": 27,
+        "at": 50.66,
+        "text": "Resident \u00b7 idle",
+        "kind": "person"
+      },
+      {
         "id": 26,
-        "at": 88.7,
+        "at": 48.06,
         "text": "Route recalculated",
         "kind": "block"
       },
       {
         "id": 25,
-        "at": 88.7,
-        "text": "Assistance request started",
-        "kind": "assist"
-      },
-      {
-        "id": 24,
-        "at": 88.67,
-        "text": "Battery recharged",
-        "kind": "check"
-      },
-      {
-        "id": 23,
-        "at": 73.02,
-        "text": "At charging dock",
-        "kind": "charge"
-      },
-      {
-        "id": 22,
-        "at": 48.06,
-        "text": "Route recalculated",
-        "kind": "block"
-      },
-      {
-        "id": 21,
         "at": 48.06,
         "text": "Return to dock started",
         "kind": "charge"
       },
       {
-        "id": 20,
+        "id": 24,
+        "at": 48.06,
+        "text": "Resident \u00b7 recovering",
+        "kind": "person"
+      },
+      {
+        "id": 23,
         "at": 48.03,
         "text": "Fall drill complete",
         "kind": "check"
       },
       {
-        "id": 19,
+        "id": 22,
         "at": 48.03,
         "text": "Alert acknowledged",
         "kind": "check"
       },
       {
-        "id": 18,
-        "at": 28.38,
+        "id": 21,
+        "at": 25.86,
         "text": "Reached resident",
         "kind": "fall"
       },
       {
-        "id": 17,
+        "id": 20,
         "at": 14.02,
         "text": "Internet restored",
         "kind": "wifi"
       },
       {
-        "id": 16,
+        "id": 19,
+        "at": 6.05,
+        "text": "Resident \u00b7 fallen",
+        "kind": "person"
+      },
+      {
+        "id": 18,
         "at": 5.02,
         "text": "Route recalculated",
         "kind": "block"
       },
       {
-        "id": 15,
+        "id": 17,
         "at": 5.02,
         "text": "Fall response started",
         "kind": "fall"
       },
       {
-        "id": 14,
+        "id": 16,
         "at": 5.02,
         "text": "Return to dock paused",
         "kind": "charge"
       },
       {
-        "id": 13,
+        "id": 15,
+        "at": 5.02,
+        "text": "Resident \u00b7 falling",
+        "kind": "person"
+      },
+      {
+        "id": 14,
         "at": 5.02,
         "text": "Fall alert in kitchen",
         "kind": "fall"
+      },
+      {
+        "id": 13,
+        "at": 4.0,
+        "text": "Resident \u00b7 requesting help",
+        "kind": "person"
       },
       {
         "id": 12,
@@ -687,14 +966,23 @@
         "kind": "system"
       }
     ],
-    "seconds": 6.936,
-    "min_range": 0.177,
+    "seconds": 11.05,
+    "min_range": 0.132,
     "vision": [
       "Horizontal",
       "Out of view",
       "Uncertain",
       "Upright"
     ],
-    "steps_with_images": 3752
+    "steps_with_images": 3761,
+    "activities": [
+      "FALLEN",
+      "FALLING",
+      "IDLE",
+      "RECOVERING",
+      "REQUESTING_HELP"
+    ],
+    "min_person": 0.957,
+    "min_static": 0.347
   }
 }

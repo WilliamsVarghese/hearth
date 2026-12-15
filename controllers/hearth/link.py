@@ -95,7 +95,7 @@ class PhysicsLink:
                     speed = b.step(info['dt'], info['pose'], info['ranges'])
             elif self.outstanding:
                 receive(self.peer)
-            scene = dict(fallen=b.fallen, blocked=b.blocked, place=b.place, person=b.person)
+            scene = dict(fallen=b.fallen, blocked=b.blocked, place=b.place, person=b.person, rig=b.human.pose, activity=b.human.state)
             packet = dict(scene=scene, speed=speed)
             if reset:
                 packet['pose'] = b.pose

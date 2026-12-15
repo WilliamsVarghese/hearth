@@ -12,7 +12,7 @@ for name in CONFIG['scenarios']:
         start=time.perf_counter_ns()
         b.preview()
         times.append((time.perf_counter_ns()-start)/1e6)
-        if not b.events and not b.jobs: break
+        if not b.events and not b.jobs and (not b.human.auto or b.t>=145): break
     if b.events or b.jobs: raise RuntimeError('Timeout in '+name)
     print(f'| {name} | {b.t:.2f} | {b.travel:.2f} | {b.completed} | {b.plans} | '
           f'{statistics.mean(times):.3f} | {statistics.quantiles(times,n=100)[94]:.3f} | {max(times):.3f} |')

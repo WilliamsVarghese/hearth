@@ -3,13 +3,17 @@ import asyncio, json, os, threading, time, queue, struct, webbrowser
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from collections import deque
 from brain import Brain,ROOT,CONFIG,ACTIONS
-from house import SCENE,PERSON,BOT,CRATE,BEAMS
+from house import SCENE,BOT,CRATE,BEAMS,BLOCK,LABELS,PLACES,TEXTURES
+from resident import RIG
 
 TOPIC='hearth/home/'
 ASSETS=ROOT/'dashboard'/'dist'
 STATIC={'/':('index.html','text/html'),'/app.js':('app.js','text/javascript'),
         '/style.css':('style.css','text/css')}
-LAYOUT=dict(home=SCENE,person=PERSON,bot=BOT,crate=CRATE,angles=BEAMS,
+for name in TEXTURES:
+    STATIC[f'/{name}.png']=(ROOT/'worlds'/'materials'/f'{name}.png','image/png')
+LAYOUT=dict(home=SCENE,rig=RIG,bot=BOT,crate=CRATE,angles=BEAMS,
+            barrier=BLOCK,labels=LABELS,rooms=list(PLACES),
             cases=list(CONFIG['scenarios']))
 
 def broker(port,ready,stop):
